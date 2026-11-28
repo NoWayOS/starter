@@ -19,7 +19,7 @@ publish = false
 
 [workspace.dependencies]
 # seL4's Microkit bindings, at the commit NoWayOS pins.
-sel4-microkit = { git = "https://github.com/seL4/rust-sel4", rev = "d441a880938209f661201704dfbee7b91c5aa905", default-features = false }
+sel4-microkit = { git = "https://github.com/seL4/rust-sel4", rev = "c819c27b076130cba9821c4555f23773e4b0bffd", default-features = false }
 
 nowayos-display = { path = "../../nowayos/crates/nowayos-display" }
 nowayos-render-eg = { path = "../../nowayos/crates/nowayos-render-eg" }
