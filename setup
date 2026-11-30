@@ -21,7 +21,7 @@ set -eu
 cd "$(dirname "$0")"
 
 ENGINE="${ENGINE:-podman}"
-IMAGE="${IMAGE:-nowayos-dev:0.1}"
+IMAGE="${IMAGE:-nowayos-dev:0.2}"
 NOWAYOS_URL="${NOWAYOS_URL:-https://github.com/NoWayOS/nowayos.git}"
 SCREEN_COMPILER_URL="${SCREEN_COMPILER_URL:-https://github.com/NoWayOS/screen-compiler.git}"
 
